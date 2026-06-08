@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devboard</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #5b21b6, #7c3aed, #a855f7);
+      color: white;
+    }
+
+    .card {
+      width: 90%;
+      max-width: 420px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 8px;
+    }
+
+    p {
+      opacity: 0.9;
+      margin-bottom: 20px;
+    }
+
+    .task {
+      background: rgba(255, 255, 255, 0.12);
+      padding: 12px 14px;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+
+    .task strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 16px;
+      background: white;
+      color: #6d28d9;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Devboard</h1>
+    <p>A minimal task tracker for developers.</p>
+
+    <div class="task">
+      <strong>Fix login bug</strong>
+      In Progress
+    </div>
+
+    <div class="task">
+      <strong>Build API endpoint</strong>
+      Review Pending
+    </div>
+
+    <div class="task">
+      <strong>Refactor dashboard UI</strong>
+      Completed
+    </div>
+
+    <a href="#" class="btn">View Tasks</a>
+  </div>
+</body>
+</html>
+
